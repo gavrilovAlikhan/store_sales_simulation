@@ -39,3 +39,6 @@ build-backend = "uv_build"
 dev = [
     "ipykernel>=7.4.0",
 ]
+
+[tool.uv.build-backend]
+module-root = "backend/src"
